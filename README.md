@@ -2,6 +2,9 @@
 
 A high-performance, multithreaded image processing framework implemented in C with POSIX threads. Features concurrent execution of various image filters and operations with configurable parallelization for optimal performance.
 
+
+![Original, Gaussian blur and Sobel edge detection produced by the processor](docs/filters-demo.png)
+
 ## Table of Contents
 
 - [Features](#features)

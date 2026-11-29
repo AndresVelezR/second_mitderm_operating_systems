@@ -1,0 +1,7 @@
+# Build output
+project/obj/
+project/img_processor
+*.o
+
+# Processed images
+project/results/
