@@ -1,4 +1,4 @@
-# Multithreaded Image Processing System
+# Parallel Image Processor
 
 A high-performance, multithreaded image processing framework implemented in C with POSIX threads. Features concurrent execution of various image filters and operations with configurable parallelization for optimal performance.
 
@@ -89,7 +89,7 @@ The project uses the following header-only libraries (included in the `stb/` dir
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/AndresVelezR/parallel-image-processor.git
 cd v1.0/project
 ```
 
@@ -170,8 +170,8 @@ Upon launch, you'll see the following options:
 ### Sample Commands
 
 ```bash
-# Run with a test image
-./img_processor shark.png
+# Run with any PNG/JPEG image
+./img_processor path/to/image.png
 
 # Build and run interactively
 make run
@@ -384,7 +384,7 @@ project/
 │   ├── image_rotation.c   # Image rotation functionality
 │   ├── threading.c        # Threading utilities
 │   ├── benchmark.c        # Performance testing
-    └── scaling.c          # Resize image
+│   └── scaling.c          # Resize image
 ├── include/               # Header files
 │   ├── image_rotation.h
 │   ├── image.h
@@ -392,23 +392,19 @@ project/
 │   ├── filters.h
 │   ├── threading.h
 │   ├── benchmark.h
-    └── scaling.h
+│   └── scaling.h
 ├── stb/                   # Third-party libraries
 │   ├── stb_image.h
 │   └── stb_image_write.h
 ├── results/               # Output directory for processed images
 ├── obj/                   # Compiled object files (generated)
-├── Makefile              # Build configuration
-└── shark.png             # Sample test image
+└── Makefile              # Build configuration
 ```
 
 ## Acknowledgments
 
-- [stb libraries](https://github.com/nothings/stb) by Sean Barrett for image I/O
-- POSIX threads documentation and community examples
-- Academic resources on parallel computing and image processing algorithms
+- [stb](https://github.com/nothings/stb) single-header libraries by Sean Barrett for image I/O (public domain / MIT).
 
+## Contributors
 
----
-
-**Built with ❤️ for Operating Systems coursework - Semester 7**
+Built with Samuel Ariza and Juan Pablo Mejía. The interactive menu and code comments are in Spanish.
