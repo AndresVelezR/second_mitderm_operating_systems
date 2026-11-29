@@ -90,7 +90,7 @@ The project uses the following header-only libraries (included in the `stb/` dir
 
 ```bash
 git clone https://github.com/AndresVelezR/parallel-image-processor.git
-cd v1.0/project
+cd parallel-image-processor/project
 ```
 
 ### 2. Download STB Libraries (if not included)
